@@ -1,0 +1,6 @@
+{
+  "name": "InnoWear IEMS + POS",
+  "description": "Integrated Enterprise Management System and Point of Sale for InnoWear Fashion Collection",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
